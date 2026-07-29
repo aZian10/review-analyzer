@@ -1,0 +1,30 @@
+# Python virtual environment
+.venv/
+
+# Python bytecode
+__pycache__/
+*.pyc
+
+# Node.js dependencies and build output
+frontend/node_modules/
+frontend/dist/
+
+# Environment variables (may contain API keys like OPENAI_API_KEY)
+.env
+
+# Runtime data (user uploads and generated exports)
+uploads/
+exports/
+
+# Logs
+*.log
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Editor and IDE settings
+.vscode/
+*.swp
+*.swo
+*~
